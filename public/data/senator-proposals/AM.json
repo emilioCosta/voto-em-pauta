@@ -296,37 +296,37 @@
         {
           "url": "https://EDUARDOBRAGAAM.COM.BR/",
           "title": "Home",
-          "sha256": "12f2357596692ea14da1319009f5b699d5d76f6726a3d5421af04bb7470c455d",
+          "sha256": "91471ef27caf128dc6eeb3a9588ff22720cfc25b0c6841dcdc513fdc149d48d2",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:26+00:00"
+          "collected_at": "2026-11-30T20:03:19+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "0b0fbdc4b95027f4d5573ebbb8fa7eabdaf705e05e07993e2acf5571723d3db9",
+          "sha256": "313a96d1287474a4b9b744b79921d76bb431dbd2c1a7c4fa4c1ef77b216df285",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:30+00:00"
+          "collected_at": "2026-11-30T20:03:23+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/noticia/lei-benicio-comissao-de-assuntos-sociais-aprova-projeto-que-amplia-seguranca-do-paciente-pediatrico/",
           "title": "Lei Benício: Comissão de Assuntos Sociais aprova projeto que amplia segurança do paciente pediátrico",
-          "sha256": "54f815ca2b054db696878d58b1fc5fffd34c225a4b7a67e28f4cb85301998049",
+          "sha256": "84f799675b4d1b854881f15ce9beb3f3b0d63e4bc47998b6e8b0b5547310e9bc",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:33+00:00"
+          "collected_at": "2026-11-30T20:03:25+00:00"
         },
         {
-          "url": "https://eduardobragaam.com.br/noticia/senado-aprova-texto-base-do-projeto-de-ajuste-fiscal-relatado-por-eduardo-braga/",
-          "title": "Senado aprova projeto de ajuste fiscal, relatado por Eduardo Braga",
-          "sha256": "933315f18beb60b97d3801091d290ba9e9353251ff6a0dc23c33db42f1aa66f9",
+          "url": "https://eduardobragaam.com.br/projetos/#main",
+          "title": "Projetos - Eduardo Braga",
+          "sha256": "0e4c80f92871135fe155dd476cf6979cf2b66a03f247b1b8d5e44a7d0f9d2bda",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:35+00:00"
+          "collected_at": "2026-11-30T20:03:28+00:00"
         },
         {
-          "url": "https://eduardobragaam.com.br/noticia/senado-aprova-texto-base-do-projeto-de-ajuste-fiscal-relatado-por-eduardo-braga/#main",
-          "title": "Senado aprova projeto de ajuste fiscal, relatado por Eduardo Braga",
-          "sha256": "7152151b673b061a2ea3f82c92dae3438277b8a077b09c4f5f60d1aa72201561",
+          "url": "https://eduardobragaam.com.br/projetos/#content",
+          "title": "Projetos - Eduardo Braga",
+          "sha256": "e525a13845827ff348fa858160196f75dc69861b7884fa2b136bdcbc81aa19ed",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:38+00:00"
+          "collected_at": "2026-11-30T20:03:31+00:00"
         }
       ],
       "statements": [
@@ -336,28 +336,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/projetos/",
           "source_title": "Projetos - Eduardo Braga",
-          "source_sha256": "0b0fbdc4b95027f4d5573ebbb8fa7eabdaf705e05e07993e2acf5571723d3db9",
-          "collected_at": "2026-11-26T17:40:30+00:00"
-        },
-        {
-          "text": "Em seu parecer, o relator detalhou a diretriz socioeconômica da proposta. Braga declarou. “Queremos um país que possa crescer com redução das desigualdades econômicas e regionais, além de assegurar um lar melhor para as futuras gerações”.",
-          "section_title": "Proposta altera o arcabouço fiscal e estabelece novas regras para compensações da Lei Kandir",
-          "topics": [],
-          "source_url": "https://eduardobragaam.com.br/noticia/senado-aprova-texto-base-do-projeto-de-ajuste-fiscal-relatado-por-eduardo-braga/",
-          "source_title": "Senado aprova projeto de ajuste fiscal, relatado por Eduardo Braga",
-          "source_sha256": "933315f18beb60b97d3801091d290ba9e9353251ff6a0dc23c33db42f1aa66f9",
-          "collected_at": "2026-11-26T17:40:35+00:00"
-        },
-        {
-          "text": "Durante as deliberações em plenário, o relator rebateu acusações sobre um eventual descumprimento de obrigações com os entes federativos. Braga descartou a ocorrência de calote ao defender a aprovação de um orçamento alinhado com a arrecadação real da União.",
-          "section_title": "Proposta altera o arcabouço fiscal e estabelece novas regras para compensações da Lei Kandir",
-          "topics": [
-            "tax-budget"
-          ],
-          "source_url": "https://eduardobragaam.com.br/noticia/senado-aprova-texto-base-do-projeto-de-ajuste-fiscal-relatado-por-eduardo-braga/",
-          "source_title": "Senado aprova projeto de ajuste fiscal, relatado por Eduardo Braga",
-          "source_sha256": "933315f18beb60b97d3801091d290ba9e9353251ff6a0dc23c33db42f1aa66f9",
-          "collected_at": "2026-11-26T17:40:35+00:00"
+          "source_sha256": "313a96d1287474a4b9b744b79921d76bb431dbd2c1a7c4fa4c1ef77b216df285",
+          "collected_at": "2026-11-30T20:03:23+00:00"
         }
       ],
       "status": "proposals-found",
@@ -389,20 +369,8 @@
         {
           "id": "tax-budget",
           "label": "Orçamento e tributos",
-          "summary": "Durante as deliberações em plenário, o relator rebateu acusações sobre um eventual descumprimento de obrigações com os entes federativos. Braga descartou a ocorrência de calote ao defender a aprovação de um orçamento alinhado com a arrecadação real da União.",
-          "excerpts": [
-            {
-              "text": "Durante as deliberações em plenário, o relator rebateu acusações sobre um eventual descumprimento de obrigações com os entes federativos. Braga descartou a ocorrência de calote ao defender a aprovação de um orçamento alinhado com a arrecadação real da União.",
-              "section_title": "Proposta altera o arcabouço fiscal e estabelece novas regras para compensações da Lei Kandir",
-              "topics": [
-                "tax-budget"
-              ],
-              "source_url": "https://eduardobragaam.com.br/noticia/senado-aprova-texto-base-do-projeto-de-ajuste-fiscal-relatado-por-eduardo-braga/",
-              "source_title": "Senado aprova projeto de ajuste fiscal, relatado por Eduardo Braga",
-              "source_sha256": "933315f18beb60b97d3801091d290ba9e9353251ff6a0dc23c33db42f1aa66f9",
-              "collected_at": "2026-11-26T17:40:35+00:00"
-            }
-          ]
+          "summary": "Não foi observado no material consultado para esta candidatura.",
+          "excerpts": []
         },
         {
           "id": "social-protection",
@@ -922,9 +890,9 @@
         {
           "url": "http://wilsonlimaam.com.br/",
           "title": "Wilson Lima",
-          "sha256": "8e01987c05ac9f9df4c9c08a802cb5e5542c872a35e1e090ecdcee86ca8805c0",
+          "sha256": "6f96153b9fade0bdef32e79d11299d11227daf074e544d3b656dbf626d981687",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:50+00:00"
+          "collected_at": "2026-11-30T20:03:43+00:00"
         }
       ],
       "statements": [],

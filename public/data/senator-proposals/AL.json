@@ -727,16 +727,16 @@
         {
           "url": "https://RENANCALHEIROS.COM.BR/",
           "title": "Senador Renan Calheiros - Perfil Biográfico, Discursos e Atuação Parlamentar",
-          "sha256": "1e3a6d3ae354c4d2bcaec2456d8f52379ab4fcb32885c9718c23160cc5fbe412",
+          "sha256": "3a51edd85e8bcb6b9db13fef03ff5553106439335f1029d45084004d17738f5b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:18+00:00"
+          "collected_at": "2026-11-30T20:03:11+00:00"
         },
         {
           "url": "https://renancalheiros.com.br/artigos/compromisso-com-a-verdade.html",
           "title": "Compromisso com a Verdade - Senador Renan Calheiros",
-          "sha256": "e40c8dc3957c4d741f37d03f8350c3a28d22b9f98d9e3d40da5f73aa95b78f7e",
+          "sha256": "d9b5c68401552e7ff0d91de2cecb5318dcacbd170ed4b6d0b9136e648c655d9e",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-26T17:40:21+00:00"
+          "collected_at": "2026-11-30T20:03:14+00:00"
         }
       ],
       "statements": [
@@ -746,8 +746,8 @@
           "topics": [],
           "source_url": "https://renancalheiros.com.br/artigos/compromisso-com-a-verdade.html",
           "source_title": "Compromisso com a Verdade - Senador Renan Calheiros",
-          "source_sha256": "e40c8dc3957c4d741f37d03f8350c3a28d22b9f98d9e3d40da5f73aa95b78f7e",
-          "collected_at": "2026-11-26T17:40:21+00:00"
+          "source_sha256": "d9b5c68401552e7ff0d91de2cecb5318dcacbd170ed4b6d0b9136e648c655d9e",
+          "collected_at": "2026-11-30T20:03:14+00:00"
         }
       ],
       "status": "proposals-found",
