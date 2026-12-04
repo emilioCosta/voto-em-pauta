@@ -296,37 +296,37 @@
         {
           "url": "https://EDUARDOBRAGAAM.COM.BR/",
           "title": "Home",
-          "sha256": "91471ef27caf128dc6eeb3a9588ff22720cfc25b0c6841dcdc513fdc149d48d2",
+          "sha256": "f165ac5d8133e97f0bc6e51da599568986ccd6291d5f5dd65751b84bc5603021",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:19+00:00"
+          "collected_at": "2026-12-04T06:49:33+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "313a96d1287474a4b9b744b79921d76bb431dbd2c1a7c4fa4c1ef77b216df285",
+          "sha256": "3c415cb1382d7a13f1153a4d13718a1be05a80f63ca66d9b0d395c2ccfa1cea9",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:23+00:00"
+          "collected_at": "2026-12-04T06:49:36+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/noticia/lei-benicio-comissao-de-assuntos-sociais-aprova-projeto-que-amplia-seguranca-do-paciente-pediatrico/",
           "title": "Lei Benício: Comissão de Assuntos Sociais aprova projeto que amplia segurança do paciente pediátrico",
-          "sha256": "84f799675b4d1b854881f15ce9beb3f3b0d63e4bc47998b6e8b0b5547310e9bc",
+          "sha256": "d8046559706f909ff6d6dd58c3139b01d1bb586c856ee4418c22ce062c847ea2",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:25+00:00"
+          "collected_at": "2026-12-04T06:49:38+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/#main",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "0e4c80f92871135fe155dd476cf6979cf2b66a03f247b1b8d5e44a7d0f9d2bda",
+          "sha256": "36ed3eb49d0160d13419d7e24afb50dd4b0c00eae9990240009e7bfb60fed359",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:28+00:00"
+          "collected_at": "2026-12-04T06:49:41+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/#content",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "e525a13845827ff348fa858160196f75dc69861b7884fa2b136bdcbc81aa19ed",
+          "sha256": "a69c274fa73d73c494152657aac22e7d0b3c7deb7ec45575ccae59152195d417",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:31+00:00"
+          "collected_at": "2026-12-04T06:49:43+00:00"
         }
       ],
       "statements": [
@@ -336,8 +336,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/projetos/",
           "source_title": "Projetos - Eduardo Braga",
-          "source_sha256": "313a96d1287474a4b9b744b79921d76bb431dbd2c1a7c4fa4c1ef77b216df285",
-          "collected_at": "2026-11-30T20:03:23+00:00"
+          "source_sha256": "3c415cb1382d7a13f1153a4d13718a1be05a80f63ca66d9b0d395c2ccfa1cea9",
+          "collected_at": "2026-12-04T06:49:36+00:00"
         }
       ],
       "status": "proposals-found",
@@ -890,9 +890,9 @@
         {
           "url": "http://wilsonlimaam.com.br/",
           "title": "Wilson Lima",
-          "sha256": "6f96153b9fade0bdef32e79d11299d11227daf074e544d3b656dbf626d981687",
+          "sha256": "304e0718da67cb112f8a6ec652facd85953eba91f0faeb7070d1c3c122f31260",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:03:43+00:00"
+          "collected_at": "2026-12-04T06:49:53+00:00"
         }
       ],
       "statements": [],

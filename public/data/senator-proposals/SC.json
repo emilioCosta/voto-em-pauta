@@ -79,37 +79,37 @@
         {
           "url": "https://AFRANIO.ORG.BR/",
           "title": "Principal - Afrânio Boppré",
-          "sha256": "0de0f0c680cf4c017d1e6537601eb7eabc1c129f660158db69d0a9001d6ee42e",
+          "sha256": "76ed3f4aef6853450eef25e4c96a8c5e23498d6a5db831fbff2a1814a7b1d5a1",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:20+00:00"
+          "collected_at": "2026-12-04T06:58:05+00:00"
         },
         {
           "url": "https://afranio.org.br/categoria/plano-diretor/",
           "title": "Arquivo para Plano Diretor - Afrânio Boppré",
-          "sha256": "2eb6f1982dc41808e2876f552ed782ece3239067ba9790881a3298358cc8b6e7",
+          "sha256": "aeed5a215d0173d7e5e60c3139e810a4fd28aaebf1bc49418a7b17c41ece4013",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:22+00:00"
+          "collected_at": "2026-12-04T06:58:08+00:00"
         },
         {
           "url": "https://afranio.org.br/2026/04/camara-aprova-regime-de-urgencia-sobre-projeto-de-cidade-esponja/",
           "title": "Câmara aprova regime de urgência sobre projeto de cidade esponja - Afrânio Boppré",
-          "sha256": "a937644975fb76e6abbff6284928c702618d727f62ce832aa485ec87ea2a6842",
+          "sha256": "b3418be487600a049f9f3f9ed5dbf167b63859cd521f06c018575b4fe5f38df2",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:25+00:00"
+          "collected_at": "2026-12-04T06:58:10+00:00"
         },
         {
           "url": "https://afranio.org.br/2026/03/municiparios-de-florianopolis-divulgam-carta-exigindo-mudanca-no-plano-de-saude-da-categoria/",
           "title": "Municipários de Florianópolis divulgam carta exigindo mudança no plano de saúde da categoria - Afrânio Boppré",
-          "sha256": "c9140a1abf5e1a22ff9be580255907bc0495439f7b43e4384646bf7d8662e8ed",
+          "sha256": "98085b2c5cefc07f5e734149fff19057f997ce52fead422627583e78853c3b23",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:27+00:00"
+          "collected_at": "2026-12-04T06:58:13+00:00"
         },
         {
           "url": "https://afranio.org.br/categoria/plano-diretor/#content",
           "title": "Arquivo para Plano Diretor - Afrânio Boppré",
-          "sha256": "171b639a92102b26105479257fcc829f43b1fc33809978efc77ca0e8f5178318",
+          "sha256": "ff8bdf0e4cbc87a012ed3635a5bd31927b2e10790dfeed435444255888bb20fe",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:29+00:00"
+          "collected_at": "2026-12-04T06:58:15+00:00"
         }
       ],
       "statements": [],
@@ -555,7 +555,7 @@
           "title": "Carol De Toni 221 · Senado",
           "sha256": "73cf824a284d95550cedb58822b0545e30bf212795b19d5b0e5b1c5ba5d8bb57",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:34+00:00"
+          "collected_at": "2026-12-04T06:58:20+00:00"
         }
       ],
       "statements": [],
@@ -782,9 +782,9 @@
         {
           "url": "https://tocomamin.com.br/",
           "title": "Tô com Amin",
-          "sha256": "5700f2e0a9537a8a6fdd41c62a82ed68a9b05cc767635d45c0017d23a10e182a",
+          "sha256": "de6f44ba979becda68c4aaf28baaaa94f209e2a945f168857662e0616a08d57d",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:11:56+00:00"
+          "collected_at": "2026-12-04T06:58:40+00:00"
         }
       ],
       "statements": [],
@@ -902,7 +902,7 @@
           "title": "Jeferson Rocha — Ideias e ações para colocar Santa Catarina em primeiro lugar",
           "sha256": "0a84134e724db1928eb998aed90345227176616bd2baf812010357bdbb3a8385",
           "kind": "official-candidate-site",
-          "collected_at": "2026-11-30T20:12:00+00:00"
+          "collected_at": "2026-12-04T06:58:43+00:00"
         }
       ],
       "statements": [
@@ -913,7 +913,7 @@
           "source_url": "https://www.jefersonrocha.store/",
           "source_title": "Jeferson Rocha — Ideias e ações para colocar Santa Catarina em primeiro lugar",
           "source_sha256": "0a84134e724db1928eb998aed90345227176616bd2baf812010357bdbb3a8385",
-          "collected_at": "2026-11-30T20:12:00+00:00"
+          "collected_at": "2026-12-04T06:58:43+00:00"
         }
       ],
       "status": "proposals-found",
