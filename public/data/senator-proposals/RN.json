@@ -725,17 +725,9 @@
       "declared_sites": [
         "https://MOTTA-CAMPEAO-SITE.LOVABLE.APP/"
       ],
-      "sources": [
-        {
-          "url": "https://MOTTA-CAMPEAO-SITE.LOVABLE.APP/",
-          "title": "Rafael Motta",
-          "sha256": "c893e563a86b03e8ddbae9bb6162cbb67be8be5bcd8fa3fea444d6c0b3446271",
-          "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:56:07+00:00"
-        }
-      ],
+      "sources": [],
       "statements": [],
-      "status": "official-site-without-extractable-proposals",
+      "status": "site-unavailable-or-disallowed",
       "sections": [
         {
           "id": "education",
@@ -955,9 +947,9 @@
         {
           "url": "https://www.samanda131.com.br/",
           "title": "Samanda Alves 131 — Samanda de Lula",
-          "sha256": "f0aa67fd7c9cac3dc83b84c90c5d7ed1bcd30f9ee29824264e226397f410ecf8",
+          "sha256": "bf1b6aeb0da0da920aa2721106b1532c21a867a03902c858cb524c7041601219",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:56:09+00:00"
+          "collected_at": "2026-12-07T20:45:22+00:00"
         }
       ],
       "statements": [],

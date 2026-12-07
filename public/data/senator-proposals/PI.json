@@ -405,39 +405,32 @@
       ],
       "sources": [
         {
-          "url": "https://tocomciro111.com/",
-          "title": "Site fora do ar",
-          "sha256": "e7db10e77132e56100709c656464ce637724f79eb0db81363a5612fe70e7d967",
-          "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:54:57+00:00"
-        },
-        {
           "url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "title": "‎Ciro Nogueira — Apple Music",
-          "sha256": "6049b2ba6d5f22951033fa3ed28317531f1d8e54e7bdb1c5d8e624d02a5c3ccd",
+          "sha256": "02438644197169a12b1deed9e930dbb9b6996135a7bd303aa1d909f48cf0d75c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:54:58+00:00"
+          "collected_at": "2026-12-07T20:44:15+00:00"
         },
         {
           "url": "https://music.amazon.com.br/artists/B0HFFJQRRY",
-          "title": "Amazon Music",
-          "sha256": "11974cf24f876a752f46bc38efd8426411d9ea92adfe33086f2cae7066c2d19a",
+          "title": "",
+          "sha256": "8ed4cc8f7541c917dc6528d4da8af9a0bb01e28109da66f620383e2877de5ac1",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:54:59+00:00"
+          "collected_at": "2026-12-07T20:44:16+00:00"
         },
         {
           "url": "https://drive.google.com/drive/u/2/folders/137daWEoQ4ISC6pswO66zgLU5-sAHjNp7",
           "title": "MATERIAL CAMPANHA - SENADOR CIRO 111 - Google Drive",
-          "sha256": "ece2010dfe07bd09c739647f7f2f3d799bd0bb6a39ad6506aaaa7eb681664697",
+          "sha256": "73bd0ca7ff55d26a4daa7398aad842fe91a572884d7a43cf4f49e1c918443073",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:55:01+00:00"
+          "collected_at": "2026-12-07T20:44:18+00:00"
         },
         {
           "url": "https://CIRONOGUEIRA.COM.BR/",
           "title": "Ciro Nogueira",
-          "sha256": "25d3c5fa27f4953b68d75c453e3a12003e71d625aeb30740613e34bbdeada7f1",
+          "sha256": "1f310c87bc4c1fcdbf948947892e946631ceedbe4e6a556561b42d353c0c2f4c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:55:04+00:00"
+          "collected_at": "2026-12-07T20:44:21+00:00"
         }
       ],
       "statements": [
@@ -447,8 +440,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "6049b2ba6d5f22951033fa3ed28317531f1d8e54e7bdb1c5d8e624d02a5c3ccd",
-          "collected_at": "2026-12-04T06:54:58+00:00"
+          "source_sha256": "02438644197169a12b1deed9e930dbb9b6996135a7bd303aa1d909f48cf0d75c",
+          "collected_at": "2026-12-07T20:44:15+00:00"
         },
         {
           "text": "Ciro 111 Senador (Eu Vou Votar) - Single Ciro 111 Senador (Eu Vou Votar) - Single",
@@ -456,8 +449,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "6049b2ba6d5f22951033fa3ed28317531f1d8e54e7bdb1c5d8e624d02a5c3ccd",
-          "collected_at": "2026-12-04T06:54:58+00:00"
+          "source_sha256": "02438644197169a12b1deed9e930dbb9b6996135a7bd303aa1d909f48cf0d75c",
+          "collected_at": "2026-12-07T20:44:15+00:00"
         }
       ],
       "status": "proposals-found",
@@ -1332,7 +1325,7 @@
           "title": "Júlio César 555 — Grupos por Território",
           "sha256": "d3c07e528580a576b20ae327cedb108db8a0863019879b75a2a443d5628f7ade",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:55:08+00:00"
+          "collected_at": "2026-12-07T20:44:24+00:00"
         }
       ],
       "statements": [],
@@ -1558,7 +1551,7 @@
           "title": "Sendor Marcelo Castro",
           "sha256": "6492c6e7433903021c162041854443ceb978a78c317269f2db12f6eb7f101f8b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-04T06:55:10+00:00"
+          "collected_at": "2026-12-07T20:44:26+00:00"
         }
       ],
       "statements": [],
