@@ -296,37 +296,30 @@
         {
           "url": "https://EDUARDOBRAGAAM.COM.BR/",
           "title": "Home",
-          "sha256": "ef06b5f96fee0391dd40bdd399224b81642c26397457195ad287bcb2ae05559c",
+          "sha256": "9e5162a882bc02ace49e619a9b3ae445ce29fa0981988d11e4eabfe31652de0a",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:38:58+00:00"
+          "collected_at": "2026-12-10T23:52:23+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "9bac7fd224aaf744a75c173b70f9bc837f8832c011b1cd1fdb7812227d188db3",
+          "sha256": "4ecda1468fac825824dcb6bdebec5b0fda1720d4e5977d56959fd3d117f3b796",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:39:01+00:00"
+          "collected_at": "2026-12-10T23:52:28+00:00"
         },
         {
-          "url": "https://eduardobragaam.com.br/noticia/lei-benicio-comissao-de-assuntos-sociais-aprova-projeto-que-amplia-seguranca-do-paciente-pediatrico/",
-          "title": "Lei Benício: Comissão de Assuntos Sociais aprova projeto que amplia segurança do paciente pediátrico",
-          "sha256": "efb51f1921cf8cc974436bd2900230cfa5a55df44316deebcf5fd1cabae16bf3",
+          "url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
+          "title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
+          "sha256": "76aef13974e2c8777121e830f863248ab78afe45599f4935d2106232b8066f20",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:39:04+00:00"
+          "collected_at": "2026-12-10T23:52:31+00:00"
         },
         {
-          "url": "https://eduardobragaam.com.br/projetos/#main",
-          "title": "Projetos - Eduardo Braga",
-          "sha256": "bf52d9c3cbc8c646e038c412acca970678bf7fee45930ceda94f5cc833e7325d",
+          "url": "https://br319ja.com.br/",
+          "title": "BR-319 sai do papel | Vitória do Amazonas",
+          "sha256": "c54d630f479b24ec495d95408cc075227701e6a4935a098601ee0266aea8aaa6",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:39:06+00:00"
-        },
-        {
-          "url": "https://eduardobragaam.com.br/projetos/#content",
-          "title": "Projetos - Eduardo Braga",
-          "sha256": "a57d0051c9c2e14ac9d74e9032ce13e7cdeaf2cb8acbda600e2e917bb25f0d8f",
-          "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:39:09+00:00"
+          "collected_at": "2026-12-10T23:52:32+00:00"
         }
       ],
       "statements": [
@@ -336,8 +329,17 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/projetos/",
           "source_title": "Projetos - Eduardo Braga",
-          "source_sha256": "9bac7fd224aaf744a75c173b70f9bc837f8832c011b1cd1fdb7812227d188db3",
-          "collected_at": "2026-12-07T20:39:01+00:00"
+          "source_sha256": "4ecda1468fac825824dcb6bdebec5b0fda1720d4e5977d56959fd3d117f3b796",
+          "collected_at": "2026-12-10T23:52:28+00:00"
+        },
+        {
+          "text": "Para ele, a medida enfrenta a evasão escolar. “Isso significa tirar os meninos das ruas, de dizer não às facções criminosas”. E resumiu: “Entre assegurar uma arma ou um diploma na mão de um cidadão brasileiro, eu quero assegurar um diploma e não uma arma”.",
+          "section_title": "Em discurso no Senado, líder do MDB afirma que o texto reorganiza o Orçamento em três frentes: investimento, governança e preservação de recursos",
+          "topics": [],
+          "source_url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
+          "source_title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
+          "source_sha256": "76aef13974e2c8777121e830f863248ab78afe45599f4935d2106232b8066f20",
+          "collected_at": "2026-12-10T23:52:31+00:00"
         }
       ],
       "status": "proposals-found",
@@ -890,9 +892,9 @@
         {
           "url": "http://wilsonlimaam.com.br/",
           "title": "Wilson Lima",
-          "sha256": "01d978ed3444cdde3ae813129c5346a949cb1580ceb517b5156a1cd70d1e3dfc",
+          "sha256": "bcfc8f0aa792c43e3de8807f3d7939abd7084b89ac4051e12e711318e6975e6a",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:39:19+00:00"
+          "collected_at": "2026-12-10T23:52:42+00:00"
         }
       ],
       "statements": [],

@@ -188,16 +188,30 @@
         {
           "url": "https://evairdemelo.com.br/",
           "title": "Deputado Federal Evair de Melo: Home",
-          "sha256": "c81523206bd4907684adcee0e3352ddda6279a858f3862743928a9d050651980",
+          "sha256": "d43c18a89dc45fa1b200d467e3f2e857b4c7a9c7ff70173514eb99d98661158e",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:05+00:00"
+          "collected_at": "2026-12-10T23:54:32+00:00"
         },
         {
-          "url": "https://evairdemelo.com.br/noticias/apos-decisao-da-justica-no-es-projeto-de-evair-avanca-na-camara-para-aliviar-cobranca-de-agua-no-campo",
-          "title": "Deputado Federal Evair de Melo: Noticias",
-          "sha256": "512e8fbc91966fad766fbf1955feb9200950ad7b9003daadaf4868f4c13f06fa",
+          "url": "https://evairdemelo.com.br/projetos",
+          "title": "Deputado Federal Evair de Melo: Projetos",
+          "sha256": "92ee38500d7ec1576eb244cfc261aa0a29feeac6ded532a4095bf4d76c580aeb",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:07+00:00"
+          "collected_at": "2026-12-10T23:54:33+00:00"
+        },
+        {
+          "url": "https://evairdemelo.com.br/projetos/anistia-reparacao-de-injusticas",
+          "title": "Deputado Federal Evair de Melo: Projetos",
+          "sha256": "6967345aea08185c42214cf3d3c33a9c5ab2cecf1bf9b4926493c3fe97449a12",
+          "kind": "official-candidate-site",
+          "collected_at": "2026-12-10T23:54:34+00:00"
+        },
+        {
+          "url": "https://evairdemelo.com.br/projetos/anistia-reparacao-de-injusticas#carousel-2",
+          "title": "Deputado Federal Evair de Melo: Projetos",
+          "sha256": "6967345aea08185c42214cf3d3c33a9c5ab2cecf1bf9b4926493c3fe97449a12",
+          "kind": "official-candidate-site",
+          "collected_at": "2026-12-10T23:54:35+00:00"
         }
       ],
       "statements": [],
@@ -646,16 +660,16 @@
         {
           "url": "https://AVERDADEDOCUMENTADA.COM.BR/",
           "title": "A Verdade Documentada!",
-          "sha256": "a0aa58dbdd00d75059b23ffd09c8b9cd315abfc3b59f6c21f04b6b5203abb4e8",
+          "sha256": "6edf46af3ab8a6579ad3a653192d1d87151a5bc22ee36ae115dbfc9880b4f093",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:18+00:00"
+          "collected_at": "2026-12-10T23:54:48+00:00"
         },
         {
           "url": "https://SENADORTRANSPARENTE.COM.BR/",
           "title": "Recursos - Senador Marcos do Val",
-          "sha256": "d05e9723bdee1cf726ca5fd33bbf08989468021367f1f19dc9f57803757a5900",
+          "sha256": "f782663d13c796e933b6f5126646bc55ee09f28f6e87c05518ebe5cfb819e77d",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:20+00:00"
+          "collected_at": "2026-12-10T23:54:50+00:00"
         }
       ],
       "statements": [],
@@ -883,7 +897,7 @@
           "title": "Senador Casagrande",
           "sha256": "4a9cf384d9f33f121c1b787247498ffbe6423b4df04e9ff8c194a5ef4cc517e9",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:23+00:00"
+          "collected_at": "2026-12-10T23:54:54+00:00"
         }
       ],
       "statements": [],
@@ -1215,9 +1229,9 @@
         {
           "url": "https://sergiomeneguelli.com.br/",
           "title": "Sergio Meneguelli – Prefeito de Colatina",
-          "sha256": "8fc8cdf2418a72a1eb0172f9ad156e4a9547305b81d2160e611ec1d9401ab190",
+          "sha256": "7446a0a6746e78d22d2055c43881ad249f54859993f3c45d7a147d0fb21b042c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-07T20:41:26+00:00"
+          "collected_at": "2026-12-10T23:54:58+00:00"
         }
       ],
       "statements": [],
