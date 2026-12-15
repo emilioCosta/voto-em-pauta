@@ -79,37 +79,37 @@
         {
           "url": "https://AFRANIO.ORG.BR/",
           "title": "Principal - Afrânio Boppré",
-          "sha256": "e4cb062fc5c6064c1d3c443ad7583f4b4b496ac74140ff2eb178d5cb9bf99a6a",
+          "sha256": "58dfc1094b8a1b4cfe514fd838d6da0f919523b03817ac0fba48f39a0b6e4dc8",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:12+00:00"
+          "collected_at": "2026-12-15T03:36:10+00:00"
         },
         {
           "url": "https://afranio.org.br/categoria/plano-diretor/",
           "title": "Arquivo para Plano Diretor - Afrânio Boppré",
-          "sha256": "7ede442b90594645ec7ba41866c952c39aa832ac240fa07273bc84f2065a450c",
+          "sha256": "5040d784f8bea41f0e0f56ba2b6c4c466e1cba227c6ad98f4c948a2ed3fd9cb9",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:15+00:00"
+          "collected_at": "2026-12-15T03:36:13+00:00"
         },
         {
           "url": "https://afranio.org.br/2026/04/camara-aprova-regime-de-urgencia-sobre-projeto-de-cidade-esponja/",
           "title": "Câmara aprova regime de urgência sobre projeto de cidade esponja - Afrânio Boppré",
-          "sha256": "f5eec8e6d89feff5997fdeba9560270a82b7005c0cb6a8587b4689125322ff24",
+          "sha256": "6a2cb5538e9b6eda9c1dc0a57e642842ec8c41d0a6689a81ef13e96736e3a63c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:17+00:00"
+          "collected_at": "2026-12-15T03:36:15+00:00"
         },
         {
           "url": "https://afranio.org.br/2026/03/municiparios-de-florianopolis-divulgam-carta-exigindo-mudanca-no-plano-de-saude-da-categoria/",
           "title": "Municipários de Florianópolis divulgam carta exigindo mudança no plano de saúde da categoria - Afrânio Boppré",
-          "sha256": "fc526a4ee1d4801432437326e107f522edd407142ecf5d475ed3b0d92caa0ff2",
+          "sha256": "38eb8ff9caef9de92aa2a013849f5169f950d8179011b8b80bdabe5124f7ab04",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:19+00:00"
+          "collected_at": "2026-12-15T03:36:17+00:00"
         },
         {
           "url": "https://afranio.org.br/categoria/plano-diretor/#content",
           "title": "Arquivo para Plano Diretor - Afrânio Boppré",
-          "sha256": "af03603c08959003115afd5731c2aafb8dfdc38c14bb59e4d634547be34578f8",
+          "sha256": "b7a166756519ba95a8a10eb60e3f09059ce79e05f078ccf17a98da09aa57faad",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:21+00:00"
+          "collected_at": "2026-12-15T03:36:20+00:00"
         }
       ],
       "statements": [],
@@ -555,7 +555,7 @@
           "title": "Carol De Toni 221 · Senado",
           "sha256": "73cf824a284d95550cedb58822b0545e30bf212795b19d5b0e5b1c5ba5d8bb57",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:28+00:00"
+          "collected_at": "2026-12-15T03:36:25+00:00"
         }
       ],
       "statements": [],
@@ -894,7 +894,7 @@
           "title": "Jeferson Rocha — Ideias e ações para colocar Santa Catarina em primeiro lugar",
           "sha256": "0a84134e724db1928eb998aed90345227176616bd2baf812010357bdbb3a8385",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-11T00:00:50+00:00"
+          "collected_at": "2026-12-15T03:36:48+00:00"
         }
       ],
       "statements": [
@@ -905,7 +905,7 @@
           "source_url": "https://www.jefersonrocha.store/",
           "source_title": "Jeferson Rocha — Ideias e ações para colocar Santa Catarina em primeiro lugar",
           "source_sha256": "0a84134e724db1928eb998aed90345227176616bd2baf812010357bdbb3a8385",
-          "collected_at": "2026-12-11T00:00:50+00:00"
+          "collected_at": "2026-12-15T03:36:48+00:00"
         }
       ],
       "status": "proposals-found",

@@ -188,34 +188,30 @@
         {
           "url": "https://evairdemelo.com.br/",
           "title": "Deputado Federal Evair de Melo: Home",
-          "sha256": "d43c18a89dc45fa1b200d467e3f2e857b4c7a9c7ff70173514eb99d98661158e",
+          "sha256": "7f7c41113512049c5078f8ac69f79f28d67cf50e88ab4630f4f4c6b34cee8552",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:32+00:00"
+          "collected_at": "2026-12-15T03:29:54+00:00"
         },
         {
-          "url": "https://evairdemelo.com.br/projetos",
-          "title": "Deputado Federal Evair de Melo: Projetos",
-          "sha256": "92ee38500d7ec1576eb244cfc261aa0a29feeac6ded532a4095bf4d76c580aeb",
+          "url": "https://evairdemelo.com.br/noticias/projeto-de-evair-para-fortalecer-a-fruticultura-chega-a-reta-final-no-senado",
+          "title": "Deputado Federal Evair de Melo: Noticias",
+          "sha256": "c05a173137dbb725e68fa140f8c76df51912343bcf6d5dde5fff6588da2a2203",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:33+00:00"
-        },
-        {
-          "url": "https://evairdemelo.com.br/projetos/anistia-reparacao-de-injusticas",
-          "title": "Deputado Federal Evair de Melo: Projetos",
-          "sha256": "6967345aea08185c42214cf3d3c33a9c5ab2cecf1bf9b4926493c3fe97449a12",
-          "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:34+00:00"
-        },
-        {
-          "url": "https://evairdemelo.com.br/projetos/anistia-reparacao-de-injusticas#carousel-2",
-          "title": "Deputado Federal Evair de Melo: Projetos",
-          "sha256": "6967345aea08185c42214cf3d3c33a9c5ab2cecf1bf9b4926493c3fe97449a12",
-          "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:35+00:00"
+          "collected_at": "2026-12-15T03:29:55+00:00"
         }
       ],
-      "statements": [],
-      "status": "official-site-without-extractable-proposals",
+      "statements": [
+        {
+          "text": "“Precisamos garantir mecanismos que favoreçam e protejam o trabalho dos produtores rurais que atuam nesse setor” , afirmou Evair ao defender a proposta.",
+          "section_title": "Projeto de Evair para fortalecer a fruticultura chega à reta final no Senado",
+          "topics": [],
+          "source_url": "https://evairdemelo.com.br/noticias/projeto-de-evair-para-fortalecer-a-fruticultura-chega-a-reta-final-no-senado",
+          "source_title": "Deputado Federal Evair de Melo: Noticias",
+          "source_sha256": "c05a173137dbb725e68fa140f8c76df51912343bcf6d5dde5fff6588da2a2203",
+          "collected_at": "2026-12-15T03:29:55+00:00"
+        }
+      ],
+      "status": "proposals-found",
       "sections": [
         {
           "id": "education",
@@ -660,16 +656,16 @@
         {
           "url": "https://AVERDADEDOCUMENTADA.COM.BR/",
           "title": "A Verdade Documentada!",
-          "sha256": "6edf46af3ab8a6579ad3a653192d1d87151a5bc22ee36ae115dbfc9880b4f093",
+          "sha256": "a8b145cbc2a9ffeabc54d5f3437a36a52e21ab40ebe04192b3dfe1c52255ca73",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:48+00:00"
+          "collected_at": "2026-12-15T03:30:11+00:00"
         },
         {
           "url": "https://SENADORTRANSPARENTE.COM.BR/",
           "title": "Recursos - Senador Marcos do Val",
-          "sha256": "f782663d13c796e933b6f5126646bc55ee09f28f6e87c05518ebe5cfb819e77d",
+          "sha256": "e8b5006db233b21b6940d6cec4b03cd0cbc3bc4e6b623f3a278df7936c6ed616",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:50+00:00"
+          "collected_at": "2026-12-15T03:30:13+00:00"
         }
       ],
       "statements": [],
@@ -897,7 +893,7 @@
           "title": "Senador Casagrande",
           "sha256": "4a9cf384d9f33f121c1b787247498ffbe6423b4df04e9ff8c194a5ef4cc517e9",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:54+00:00"
+          "collected_at": "2026-12-15T03:30:17+00:00"
         }
       ],
       "statements": [],
@@ -1229,9 +1225,9 @@
         {
           "url": "https://sergiomeneguelli.com.br/",
           "title": "Sergio Meneguelli – Prefeito de Colatina",
-          "sha256": "7446a0a6746e78d22d2055c43881ad249f54859993f3c45d7a147d0fb21b042c",
+          "sha256": "e8d4855e0fc0530fa11e6e28c54595bc01b6146cd3afa837dfd634558217f8d8",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:54:58+00:00"
+          "collected_at": "2026-12-15T03:30:22+00:00"
         }
       ],
       "statements": [],

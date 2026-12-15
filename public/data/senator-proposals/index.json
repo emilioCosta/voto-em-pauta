@@ -67,7 +67,7 @@
       "label": "Justiça e defesa"
     }
   ],
-  "generated_at": "2026-12-11T00:02:16+00:00",
+  "generated_at": "2026-12-15T03:38:21+00:00",
   "partitions": {
     "AC": {
       "path": "/data/senator-proposals/AC.json",
@@ -107,7 +107,7 @@
     "ES": {
       "path": "/data/senator-proposals/ES.json",
       "candidates": 11,
-      "with_proposals": 0
+      "with_proposals": 1
     },
     "GO": {
       "path": "/data/senator-proposals/GO.json",

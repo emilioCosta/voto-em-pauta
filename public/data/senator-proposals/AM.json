@@ -296,30 +296,30 @@
         {
           "url": "https://EDUARDOBRAGAAM.COM.BR/",
           "title": "Home",
-          "sha256": "9e5162a882bc02ace49e619a9b3ae445ce29fa0981988d11e4eabfe31652de0a",
+          "sha256": "b225196a94a8983805b0f9dae15d49541d974b4d92f2f4888a257422db1f107b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:52:23+00:00"
+          "collected_at": "2026-12-15T03:27:30+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "4ecda1468fac825824dcb6bdebec5b0fda1720d4e5977d56959fd3d117f3b796",
+          "sha256": "b2be4135de662223ac76d2eb98dcd360cefec26aa72dfedc010b913b93bf8345",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:52:28+00:00"
+          "collected_at": "2026-12-15T03:27:34+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
           "title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
-          "sha256": "76aef13974e2c8777121e830f863248ab78afe45599f4935d2106232b8066f20",
+          "sha256": "d3454ac993c61e5e26869d3fcd930044910170a114fa3745f6a4052093cdb7a5",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:52:31+00:00"
+          "collected_at": "2026-12-15T03:27:37+00:00"
         },
         {
           "url": "https://br319ja.com.br/",
           "title": "BR-319 sai do papel | Vitória do Amazonas",
-          "sha256": "c54d630f479b24ec495d95408cc075227701e6a4935a098601ee0266aea8aaa6",
+          "sha256": "82d47c732f97bb9b54f58f32a958cb9628ead1e3c66b24f9b945be6b25735043",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:52:32+00:00"
+          "collected_at": "2026-12-15T03:27:38+00:00"
         }
       ],
       "statements": [
@@ -329,8 +329,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/projetos/",
           "source_title": "Projetos - Eduardo Braga",
-          "source_sha256": "4ecda1468fac825824dcb6bdebec5b0fda1720d4e5977d56959fd3d117f3b796",
-          "collected_at": "2026-12-10T23:52:28+00:00"
+          "source_sha256": "b2be4135de662223ac76d2eb98dcd360cefec26aa72dfedc010b913b93bf8345",
+          "collected_at": "2026-12-15T03:27:34+00:00"
         },
         {
           "text": "Para ele, a medida enfrenta a evasão escolar. “Isso significa tirar os meninos das ruas, de dizer não às facções criminosas”. E resumiu: “Entre assegurar uma arma ou um diploma na mão de um cidadão brasileiro, eu quero assegurar um diploma e não uma arma”.",
@@ -338,8 +338,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
           "source_title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
-          "source_sha256": "76aef13974e2c8777121e830f863248ab78afe45599f4935d2106232b8066f20",
-          "collected_at": "2026-12-10T23:52:31+00:00"
+          "source_sha256": "d3454ac993c61e5e26869d3fcd930044910170a114fa3745f6a4052093cdb7a5",
+          "collected_at": "2026-12-15T03:27:37+00:00"
         }
       ],
       "status": "proposals-found",
@@ -892,9 +892,9 @@
         {
           "url": "http://wilsonlimaam.com.br/",
           "title": "Wilson Lima",
-          "sha256": "bcfc8f0aa792c43e3de8807f3d7939abd7084b89ac4051e12e711318e6975e6a",
+          "sha256": "886c1c752cf51d8e992c2d3fd44fe348dc5dbea3144768cb79fd2ece8cdcfd29",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-10T23:52:42+00:00"
+          "collected_at": "2026-12-15T03:27:50+00:00"
         }
       ],
       "statements": [],
