@@ -187,9 +187,9 @@
         {
           "url": "https://WWW.CELSOSABINO.COM.BR/",
           "title": "INÍCIO | Celso Sabino",
-          "sha256": "d3cfa43c7cf69ad64a6d30261daa6c3ed4c9488a33c08ba3d1269ac795a9bb09",
+          "sha256": "d9e69c02a44fc7cc0c460c271913d6d338c726114df15bb5ce4425b7b154c53e",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:32:33+00:00"
+          "collected_at": "2026-12-17T14:09:21+00:00"
         }
       ],
       "statements": [],
@@ -305,9 +305,9 @@
         {
           "url": "https://chicaosenador.com.br/",
           "title": "Chicão 444",
-          "sha256": "a6aab1efb5ee136a639a30e4baf3f71440be7505891d37ec7f9d520703c69a58",
+          "sha256": "13ad94bbb76be246022ca2652f60e03a81caba063a1ca0799ef75149006f7a8a",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:32:38+00:00"
+          "collected_at": "2026-12-17T14:09:25+00:00"
         }
       ],
       "statements": [
@@ -317,8 +317,8 @@
           "topics": [],
           "source_url": "https://chicaosenador.com.br/",
           "source_title": "Chicão 444",
-          "source_sha256": "a6aab1efb5ee136a639a30e4baf3f71440be7505891d37ec7f9d520703c69a58",
-          "collected_at": "2026-12-15T03:32:38+00:00"
+          "source_sha256": "13ad94bbb76be246022ca2652f60e03a81caba063a1ca0799ef75149006f7a8a",
+          "collected_at": "2026-12-17T14:09:25+00:00"
         },
         {
           "text": "E ao lado do Helder, parceiro de mais de 20 anos, o trabalho é dobrado. Vamos trazer muito mais conquistas para o estado, apoiando a Governadora Hana no projeto que continuará fazendo o Pará avançar cada vez mais.",
@@ -326,8 +326,8 @@
           "topics": [],
           "source_url": "https://chicaosenador.com.br/",
           "source_title": "Chicão 444",
-          "source_sha256": "a6aab1efb5ee136a639a30e4baf3f71440be7505891d37ec7f9d520703c69a58",
-          "collected_at": "2026-12-15T03:32:38+00:00"
+          "source_sha256": "13ad94bbb76be246022ca2652f60e03a81caba063a1ca0799ef75149006f7a8a",
+          "collected_at": "2026-12-17T14:09:25+00:00"
         }
       ],
       "status": "proposals-found",
@@ -660,9 +660,9 @@
         {
           "url": "https://timebarra.com.br/",
           "title": "Time Barra | O time de Bolsonaro no Pará",
-          "sha256": "51c49eec02988ffb35c3fe9bb6f78531eb3909cd9cb3ec66f0735eaff90b0fcc",
+          "sha256": "5c7983fa15f9a608526d5f4ca690980cec99ad3d0f65ce5d634501de9d76f4eb",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:32:41+00:00"
+          "collected_at": "2026-12-17T14:09:27+00:00"
         }
       ],
       "statements": [
@@ -672,8 +672,8 @@
           "topics": [],
           "source_url": "https://timebarra.com.br/",
           "source_title": "Time Barra | O time de Bolsonaro no Pará",
-          "source_sha256": "51c49eec02988ffb35c3fe9bb6f78531eb3909cd9cb3ec66f0735eaff90b0fcc",
-          "collected_at": "2026-12-15T03:32:41+00:00"
+          "source_sha256": "5c7983fa15f9a608526d5f4ca690980cec99ad3d0f65ce5d634501de9d76f4eb",
+          "collected_at": "2026-12-17T14:09:27+00:00"
         },
         {
           "text": "Médica, mãe, cristã e mulher de direita. Convidada por Michelle Bolsonaro para integrar o PL Mulher, Tati Barra conhece a saúde pública por dentro e entrou na política para defender as mulheres, as crianças, as famílias e os valores cristãos.",
@@ -683,8 +683,8 @@
           ],
           "source_url": "https://timebarra.com.br/",
           "source_title": "Time Barra | O time de Bolsonaro no Pará",
-          "source_sha256": "51c49eec02988ffb35c3fe9bb6f78531eb3909cd9cb3ec66f0735eaff90b0fcc",
-          "collected_at": "2026-12-15T03:32:41+00:00"
+          "source_sha256": "5c7983fa15f9a608526d5f4ca690980cec99ad3d0f65ce5d634501de9d76f4eb",
+          "collected_at": "2026-12-17T14:09:27+00:00"
         }
       ],
       "status": "proposals-found",
@@ -708,8 +708,8 @@
               ],
               "source_url": "https://timebarra.com.br/",
               "source_title": "Time Barra | O time de Bolsonaro no Pará",
-              "source_sha256": "51c49eec02988ffb35c3fe9bb6f78531eb3909cd9cb3ec66f0735eaff90b0fcc",
-              "collected_at": "2026-12-15T03:32:41+00:00"
+              "source_sha256": "5c7983fa15f9a608526d5f4ca690980cec99ad3d0f65ce5d634501de9d76f4eb",
+              "collected_at": "2026-12-17T14:09:27+00:00"
             }
           ]
         },
@@ -1137,7 +1137,7 @@
           "title": "Helder Barbalho 151 — Candidato ao Senado Federal",
           "sha256": "fa82b7720b366621a5ae6d22c8bb743d744bfd3811302b3680e479cbf298d6ec",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:32:46+00:00"
+          "collected_at": "2026-12-17T14:09:31+00:00"
         }
       ],
       "statements": [],

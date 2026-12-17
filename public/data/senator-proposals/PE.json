@@ -189,7 +189,7 @@
           "title": "Eduardo da Fonte | Candidato ao Senado por Pernambuco",
           "sha256": "14693fad61bb5d6ef8c494255a44a55d7656a3df7303420e3564cf18b6c81d8c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:03+00:00"
+          "collected_at": "2026-12-17T14:09:47+00:00"
         }
       ],
       "statements": [],
@@ -415,7 +415,7 @@
           "title": "Humberto Costa - Senador de Lula, senador de Pernambuco",
           "sha256": "a76c3e63d5043511b982d71b9f5a33a765d84f9d21c6e936ad5d9dae68c5913e",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:06+00:00"
+          "collected_at": "2026-12-17T14:09:49+00:00"
         }
       ],
       "statements": [],
@@ -531,9 +531,9 @@
         {
           "url": "https://candidatos.pco.org.br/c/mailson-da-silva-neto/",
           "title": "MAILSON DA SILVA NETO - Portal Eleitoral do PCO",
-          "sha256": "196bd01cafb5b11948853b7d0e087fbf253464c39526de9f4294133953f03385",
+          "sha256": "c926ddc2f85092fc88b92bdb74dd6a47eadce9f2db499e9b1de8a238770ef5b5",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:10+00:00"
+          "collected_at": "2026-12-17T14:09:52+00:00"
         }
       ],
       "statements": [],
@@ -753,9 +753,17 @@
       "declared_sites": [
         "https://mariliaarraes.com/"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://mariliaarraes.com/",
+          "title": "Jantar de celebração da diplomação | Marília Arraes",
+          "sha256": "4097ffda54027246d2c457b37ade213a241dfabd5713070c61e58bca5aa5828f",
+          "kind": "official-candidate-site",
+          "collected_at": "2026-12-17T14:09:53+00:00"
+        }
+      ],
       "statements": [],
-      "status": "site-unavailable-or-disallowed",
+      "status": "official-site-without-extractable-proposals",
       "sections": [
         {
           "id": "education",

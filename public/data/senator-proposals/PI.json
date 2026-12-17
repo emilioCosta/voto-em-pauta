@@ -407,30 +407,30 @@
         {
           "url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "title": "‎Ciro Nogueira — Apple Music",
-          "sha256": "b6f04fc8ebf46c8a5acbecb44710f519b77292e4c8253df1b9ddfc1c303f22dd",
+          "sha256": "494696db760efe82f93248158146a0a7f0da30edf92227c7eee87c9c27f0f656",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:29+00:00"
+          "collected_at": "2026-12-17T14:10:10+00:00"
         },
         {
           "url": "https://music.amazon.com.br/artists/B0HFFJQRRY",
           "title": "Amazon Music",
-          "sha256": "b5b718b93ceaa22040c607f050152ff718f967da74c320733feb552f7deba332",
+          "sha256": "41bb175f2f4f3b6f29ac95acac027907e25d972d4a6da87a84f249852ae214d7",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:30+00:00"
+          "collected_at": "2026-12-17T14:10:11+00:00"
         },
         {
           "url": "https://drive.google.com/drive/u/2/folders/137daWEoQ4ISC6pswO66zgLU5-sAHjNp7",
           "title": "MATERIAL CAMPANHA - SENADOR CIRO 111 - Google Drive",
-          "sha256": "d2a3b4eb947687984028364226faf69a475c180d7cdc09c2cbcf90398d802db9",
+          "sha256": "9a15476a959307c60d089dd4dc5d910050bfa0851f5c3d08f947b4eda7d5948a",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:32+00:00"
+          "collected_at": "2026-12-17T14:10:13+00:00"
         },
         {
           "url": "https://CIRONOGUEIRA.COM.BR/",
           "title": "Ciro Nogueira",
-          "sha256": "fcf5c526c8171d426231f8c824643a29f81a16e8a96782b60c3349f0ee34f231",
+          "sha256": "79bdbab53db58db710a852fdb05179cb327a585928296999b953ff428c717ccb",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:36+00:00"
+          "collected_at": "2026-12-17T14:10:16+00:00"
         }
       ],
       "statements": [
@@ -440,8 +440,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "b6f04fc8ebf46c8a5acbecb44710f519b77292e4c8253df1b9ddfc1c303f22dd",
-          "collected_at": "2026-12-15T03:33:29+00:00"
+          "source_sha256": "494696db760efe82f93248158146a0a7f0da30edf92227c7eee87c9c27f0f656",
+          "collected_at": "2026-12-17T14:10:10+00:00"
         },
         {
           "text": "Ciro 111 Senador (Eu Vou Votar) - Single Ciro 111 Senador (Eu Vou Votar) - Single",
@@ -449,8 +449,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "b6f04fc8ebf46c8a5acbecb44710f519b77292e4c8253df1b9ddfc1c303f22dd",
-          "collected_at": "2026-12-15T03:33:29+00:00"
+          "source_sha256": "494696db760efe82f93248158146a0a7f0da30edf92227c7eee87c9c27f0f656",
+          "collected_at": "2026-12-17T14:10:10+00:00"
         }
       ],
       "status": "proposals-found",
@@ -1325,7 +1325,7 @@
           "title": "Júlio César 555 — Grupos por Território",
           "sha256": "d3c07e528580a576b20ae327cedb108db8a0863019879b75a2a443d5628f7ade",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:40+00:00"
+          "collected_at": "2026-12-17T14:10:19+00:00"
         }
       ],
       "statements": [],
@@ -1551,7 +1551,7 @@
           "title": "Sendor Marcelo Castro",
           "sha256": "6492c6e7433903021c162041854443ceb978a78c317269f2db12f6eb7f101f8b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-15T03:33:42+00:00"
+          "collected_at": "2026-12-17T14:10:21+00:00"
         }
       ],
       "statements": [],
