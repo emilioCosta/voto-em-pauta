@@ -408,7 +408,7 @@
           "title": "CID",
           "sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:52:20+00:00"
+          "collected_at": "2026-12-31T15:13:18+00:00"
         }
       ],
       "statements": [
@@ -421,7 +421,7 @@
           "source_url": "https://CIDGOMES.COM.BR/",
           "source_title": "CID",
           "source_sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
-          "collected_at": "2026-12-24T14:52:20+00:00"
+          "collected_at": "2026-12-31T15:13:18+00:00"
         },
         {
           "text": "Defender os interesses do Ceará no Congresso, buscar recursos para os municípios e construir articulações que transformem decisões em investimentos e resultados.",
@@ -430,7 +430,7 @@
           "source_url": "https://CIDGOMES.COM.BR/",
           "source_title": "CID",
           "source_sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
-          "collected_at": "2026-12-24T14:52:20+00:00"
+          "collected_at": "2026-12-31T15:13:18+00:00"
         },
         {
           "text": "Defender recursos e projetos que garantam segurança hídrica, saneamento, mobilidade e infraestrutura para o desenvolvimento dos municípios cearenses.",
@@ -441,7 +441,7 @@
           "source_url": "https://CIDGOMES.COM.BR/",
           "source_title": "CID",
           "source_sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
-          "collected_at": "2026-12-24T14:52:20+00:00"
+          "collected_at": "2026-12-31T15:13:18+00:00"
         }
       ],
       "status": "proposals-found",
@@ -460,7 +460,7 @@
               "source_url": "https://CIDGOMES.COM.BR/",
               "source_title": "CID",
               "source_sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
-              "collected_at": "2026-12-24T14:52:20+00:00"
+              "collected_at": "2026-12-31T15:13:18+00:00"
             }
           ]
         },
@@ -508,7 +508,7 @@
               "source_url": "https://CIDGOMES.COM.BR/",
               "source_title": "CID",
               "source_sha256": "56cce666a08f68436b9513b0fb58f1e32e8f3cb257506ed78abfe217aeb1e098",
-              "collected_at": "2026-12-24T14:52:20+00:00"
+              "collected_at": "2026-12-31T15:13:18+00:00"
             }
           ]
         },
@@ -803,40 +803,71 @@
         {
           "url": "https://luiziannelins.com/",
           "title": "Luizianne Lins | Espaço de debate do mandato da deputada federal Luizianne Lins",
-          "sha256": "37ae7ac64e35b1ce7d5ce0fd2f134fea070d124afcee10ca1a37f97a63d0e718",
+          "sha256": "4177f5f7d12fe971d7e00ef5effeb66d841137480f71637b9dbac3ae4112cd93",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:52:24+00:00"
+          "collected_at": "2026-12-31T15:13:21+00:00"
         },
         {
           "url": "https://chat.luiziannelins.com/",
           "title": "Converse com Luizianninha, a Assistente da Luizianne",
-          "sha256": "0592ea750cad7485dc54e87566161c070670ffd2be137dcecc2ba4535cda5f43",
+          "sha256": "ee65294104a04a484dde7851c8b473a94018963e6cf7447450bacf57608a97ed",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:52:26+00:00"
+          "collected_at": "2026-12-31T15:13:23+00:00"
         },
         {
           "url": "https://chat.luiziannelins.com/r/1HJR9TND",
           "title": "Converse com Luizianninha, a Assistente da Luizianne",
-          "sha256": "a9e39f30574c39d0d027a5c0ab4e10ec740d144cdcf6fe8ab111f7cb09a78de8",
+          "sha256": "82ef224bad4315eb89aa22c40bf1999261cd9e42be5d7fc6b2b21038114d7737",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:52:28+00:00"
+          "collected_at": "2026-12-31T15:13:25+00:00"
         },
         {
           "url": "https://chat.luiziannelins.com/?guard=1",
           "title": "Converse com Luizianninha, a Assistente da Luizianne",
-          "sha256": "f27f443d72b7c7dbb2f503b623fc76663d6c59e31fa9441b26374024895ce31d",
+          "sha256": "640ae384063ef7ed49f3248898480c633b5126dbda49be0d0f21c517e5725ba8",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:52:29+00:00"
+          "collected_at": "2026-12-31T15:13:26+00:00"
+        },
+        {
+          "url": "https://QUEROAPOIAR.COM.BR/LUIZIANNELINS",
+          "title": "Vaquinha Eleitoral da Luizianne 2026 | QueroApoiar",
+          "sha256": "269b56508b699ca0deec0d235988511133b92f25933230af8d2972775e0c7953",
+          "kind": "official-candidate-site",
+          "collected_at": "2026-12-31T15:13:28+00:00"
         }
       ],
-      "statements": [],
-      "status": "official-site-without-extractable-proposals",
+      "statements": [
+        {
+          "text": "Ao longo da minha vida pública, sempre escolhi estar ao lado de quem mais precisa. Foi assim como prefeita de Fortaleza, como deputada federal e seguirá sendo nesta nova etapa da minha trajetória pública. Defendo um Brasil mais justo, com direitos para quem trabalha, proteção às mulheres, fortalecimento do SUS, educação pública de qualidade, valorização da cultura, defesa da democracia e desenvolvimento para o Ceará. Acredito que a política se fortalece com participação, diálogo e compromisso com o interesse público. Por isso, cada contribuição fortalece este projeto coletivo e amplia nossas possibilidades de diálogo. A sua contribuição vai ajudar a ampliar nossa presença em diferentes regiões do Ceará, promover encontros, ouvir as pessoas, apresentar ideias e fortalecer nosso projeto de um Ceará com mais oportunidade para todas e todos. Se você acredita nesses valores e deseja apoiar essa iniciativa, sua contribuição será muito importante. Agradeço pela confiança, pelo incentivo e por fazer parte desta construção coletiva.",
+          "section_title": "Luizianne",
+          "topics": [
+            "education"
+          ],
+          "source_url": "https://QUEROAPOIAR.COM.BR/LUIZIANNELINS",
+          "source_title": "Vaquinha Eleitoral da Luizianne 2026 | QueroApoiar",
+          "source_sha256": "269b56508b699ca0deec0d235988511133b92f25933230af8d2972775e0c7953",
+          "collected_at": "2026-12-31T15:13:28+00:00"
+        }
+      ],
+      "status": "proposals-found",
       "sections": [
         {
           "id": "education",
           "label": "Educação",
-          "summary": "Não foi observado no material consultado para esta candidatura.",
-          "excerpts": []
+          "summary": "Ao longo da minha vida pública, sempre escolhi estar ao lado de quem mais precisa. Foi assim como prefeita de Fortaleza, como deputada federal e seguirá sendo nesta nova etapa da minha trajetória pública.",
+          "excerpts": [
+            {
+              "text": "Ao longo da minha vida pública, sempre escolhi estar ao lado de quem mais precisa. Foi assim como prefeita de Fortaleza, como deputada federal e seguirá sendo nesta nova etapa da minha trajetória pública. Defendo um Brasil mais justo, com direitos para quem trabalha, proteção às mulheres, fortalecimento do SUS, educação pública de qualidade, valorização da cultura, defesa da democracia e desenvolvimento para o Ceará. Acredito que a política se fortalece com participação, diálogo e compromisso com o interesse público. Por isso, cada contribuição fortalece este projeto coletivo e amplia nossas possibilidades de diálogo. A sua contribuição vai ajudar a ampliar nossa presença em diferentes regiões do Ceará, promover encontros, ouvir as pessoas, apresentar ideias e fortalecer nosso projeto de um Ceará com mais oportunidade para todas e todos. Se você acredita nesses valores e deseja apoiar essa iniciativa, sua contribuição será muito importante. Agradeço pela confiança, pelo incentivo e por fazer parte desta construção coletiva.",
+              "section_title": "Luizianne",
+              "topics": [
+                "education"
+              ],
+              "source_url": "https://QUEROAPOIAR.COM.BR/LUIZIANNELINS",
+              "source_title": "Vaquinha Eleitoral da Luizianne 2026 | QueroApoiar",
+              "source_sha256": "269b56508b699ca0deec0d235988511133b92f25933230af8d2972775e0c7953",
+              "collected_at": "2026-12-31T15:13:28+00:00"
+            }
+          ]
         },
         {
           "id": "health",

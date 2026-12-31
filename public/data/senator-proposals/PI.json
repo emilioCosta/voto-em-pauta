@@ -407,30 +407,30 @@
         {
           "url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "title": "‎Ciro Nogueira — Apple Music",
-          "sha256": "0cc6b71b0bd6d11f6ca3e4104e5c537aafc77d6005fb9575c5df00c0f28bb856",
+          "sha256": "6594569864edd5a2afdd4022e4687be278ed71bf69cd6dc451035fa86dab6790",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:03+00:00"
+          "collected_at": "2026-12-31T15:17:33+00:00"
         },
         {
           "url": "https://music.amazon.com.br/artists/B0HFFJQRRY",
-          "title": "Amazon Music",
-          "sha256": "c6e15fce1bc7d01003bd148ee405ef204ba15cabee62e1d1edb5d5f7d3dc68eb",
+          "title": "",
+          "sha256": "92aedf9aaa486ab4da39d2fad1b0bf5d7d9617a347b691a77f256a9431932384",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:04+00:00"
+          "collected_at": "2026-12-31T15:17:34+00:00"
         },
         {
           "url": "https://drive.google.com/drive/u/2/folders/137daWEoQ4ISC6pswO66zgLU5-sAHjNp7",
           "title": "MATERIAL CAMPANHA - SENADOR CIRO 111 - Google Drive",
-          "sha256": "7da372da9c16c7afa498d4cd2c6d5ae8f0e63296c82e9b07081d02030757d584",
+          "sha256": "197dcbd46acbbed406b2e9bbb718926527e56e63c2092a85817c1a641f3b9b2f",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:06+00:00"
+          "collected_at": "2026-12-31T15:17:35+00:00"
         },
         {
           "url": "https://CIRONOGUEIRA.COM.BR/",
           "title": "Ciro Nogueira",
-          "sha256": "1b5202ece55d91df418187245de735242a6f8788c0640cc69987439565ba00a3",
+          "sha256": "f380f008fa647f0f0c6f73f54cb05df0d464c3406fbdc1a4c8fc33e69eb44a7c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:10+00:00"
+          "collected_at": "2026-12-31T15:17:39+00:00"
         }
       ],
       "statements": [
@@ -440,8 +440,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "0cc6b71b0bd6d11f6ca3e4104e5c537aafc77d6005fb9575c5df00c0f28bb856",
-          "collected_at": "2026-12-24T14:57:03+00:00"
+          "source_sha256": "6594569864edd5a2afdd4022e4687be278ed71bf69cd6dc451035fa86dab6790",
+          "collected_at": "2026-12-31T15:17:33+00:00"
         },
         {
           "text": "Ciro 111 Senador (Eu Vou Votar) - Single Ciro 111 Senador (Eu Vou Votar) - Single",
@@ -449,8 +449,8 @@
           "topics": [],
           "source_url": "https://music.apple.com/br/artist/ciro-nogueira/6796064638",
           "source_title": "‎Ciro Nogueira — Apple Music",
-          "source_sha256": "0cc6b71b0bd6d11f6ca3e4104e5c537aafc77d6005fb9575c5df00c0f28bb856",
-          "collected_at": "2026-12-24T14:57:03+00:00"
+          "source_sha256": "6594569864edd5a2afdd4022e4687be278ed71bf69cd6dc451035fa86dab6790",
+          "collected_at": "2026-12-31T15:17:33+00:00"
         }
       ],
       "status": "proposals-found",
@@ -1325,7 +1325,7 @@
           "title": "Júlio César 555 — Grupos por Território",
           "sha256": "d3c07e528580a576b20ae327cedb108db8a0863019879b75a2a443d5628f7ade",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:14+00:00"
+          "collected_at": "2026-12-31T15:17:43+00:00"
         }
       ],
       "statements": [],
@@ -1551,7 +1551,7 @@
           "title": "Sendor Marcelo Castro",
           "sha256": "6492c6e7433903021c162041854443ceb978a78c317269f2db12f6eb7f101f8b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:57:17+00:00"
+          "collected_at": "2026-12-31T15:17:45+00:00"
         }
       ],
       "statements": [],
@@ -1879,9 +1879,17 @@
       "declared_sites": [
         "https://www.pastorsena.com.br/"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.pastorsena.com.br/",
+          "title": "Pastor Sena Santos — Fé, Família e Palavra | AD Goitacazes, Teresina-PI",
+          "sha256": "530c29d79579c26225b92875259f53c901ec3b191d0b650f5372e0be83eb397c",
+          "kind": "official-candidate-site",
+          "collected_at": "2026-12-31T15:17:47+00:00"
+        }
+      ],
       "statements": [],
-      "status": "site-unavailable-or-disallowed",
+      "status": "official-site-without-extractable-proposals",
       "sections": [
         {
           "id": "education",

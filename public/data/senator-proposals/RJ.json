@@ -626,16 +626,16 @@
         {
           "url": "https://heliosecco.com.br/",
           "title": "Helio Secco 144 — Candidato ao Senado pelo RJ",
-          "sha256": "9972d191d5d493a3fb7994bb991cbb6d1a49be5ee4092964b5f2515250fc3832",
+          "sha256": "508015bd29076735829f31992605d16306c3961e4a102ad51f52950a1904ec1b",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:58:04+00:00"
+          "collected_at": "2026-12-31T15:18:29+00:00"
         },
         {
           "url": "https://heliosecco.com.br/#plano",
           "title": "Helio Secco 144 — Candidato ao Senado pelo RJ",
-          "sha256": "f1b889e79fa42f27334eb4e034727b7f75689b7e103d6672884cedf311f53104",
+          "sha256": "eee4b63d8ea78d6cb3d84a3eb1c2120718820ed8d91f34f41e0fa7b7c816aadf",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:58:05+00:00"
+          "collected_at": "2026-12-31T15:18:30+00:00"
         }
       ],
       "statements": [],
@@ -972,7 +972,7 @@
           "title": "Página padrão",
           "sha256": "6eb63eabeceac7b9b1a0854d93bd1c4bf0b0ce5b2d51163025a1e0036c3c09bc",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:58:11+00:00"
+          "collected_at": "2026-12-31T15:18:35+00:00"
         }
       ],
       "statements": [],
@@ -1088,16 +1088,16 @@
         {
           "url": "https://senadormarcosdias.com.br/",
           "title": "Marcos Dias Senador",
-          "sha256": "e2f801da06b079c2dd6a21c714f06b943f7331ccb5cd5e637cba7ba31dc77a19",
+          "sha256": "ce6a652cafcb1f5351687a67cee8b473a192f1cff84bbcf4d4f80711e3e175a4",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:58:12+00:00"
+          "collected_at": "2026-12-31T15:18:36+00:00"
         },
         {
           "url": "https://senadormarcosdias.com.br/coragem-e-compromisso-para-construir-um-brasil-diferente/",
           "title": "Coragem e compromisso para construir um Brasil diferente – Marcos Dias Senador",
-          "sha256": "55d13e8755cd94ef49dc87518c9c434b444fdde270258a0e81190fb3c9427d8b",
+          "sha256": "19f46ff725f37b8ff85c72cce25a4e6bab20c02d0d31ed1d00dbb531552fb25a",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:58:13+00:00"
+          "collected_at": "2026-12-31T15:18:38+00:00"
         }
       ],
       "statements": [
@@ -1107,8 +1107,8 @@
           "topics": [],
           "source_url": "https://senadormarcosdias.com.br/coragem-e-compromisso-para-construir-um-brasil-diferente/",
           "source_title": "Coragem e compromisso para construir um Brasil diferente – Marcos Dias Senador",
-          "source_sha256": "55d13e8755cd94ef49dc87518c9c434b444fdde270258a0e81190fb3c9427d8b",
-          "collected_at": "2026-12-24T14:58:13+00:00"
+          "source_sha256": "19f46ff725f37b8ff85c72cce25a4e6bab20c02d0d31ed1d00dbb531552fb25a",
+          "collected_at": "2026-12-31T15:18:38+00:00"
         }
       ],
       "status": "proposals-found",

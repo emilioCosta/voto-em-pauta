@@ -296,37 +296,37 @@
         {
           "url": "https://EDUARDOBRAGAAM.COM.BR/",
           "title": "Home",
-          "sha256": "8f8afcf05281ce16b891d3c3aaadd17a0c771290921127c4e4b75c8b6a66d334",
+          "sha256": "b217ffb4c664c058782672c8ce031b6fc2b7d105f45830babf9182204dee5a66",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:00+00:00"
+          "collected_at": "2026-12-31T15:11:55+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "5ce432017dd402cba44259ad91b4e38cae455c322490c0ecb698ac8407170803",
+          "sha256": "8f97b8d529341fcf5355b55808525cb4a212d0a9551db8a8630ce17057d00483",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:04+00:00"
+          "collected_at": "2026-12-31T15:11:58+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
           "title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
-          "sha256": "7efcef697c9b492177c10a35b7e255957ff3281aeb03bb367d277baa074b0ab8",
+          "sha256": "82e754b7254e353907694e9d7dd83b2e33c1faf64c7d9ab80ec5d6561d94dd09",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:07+00:00"
+          "collected_at": "2026-12-31T15:12:00+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/#main",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "5569feae6644f6b80f06767b782fb1023603dec00fadb2c6b30b9ae33583cd38",
+          "sha256": "be0b0ec0b913020f7d906c59919973162d6316584fd940affdfb95a68da39684",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:10+00:00"
+          "collected_at": "2026-12-31T15:12:02+00:00"
         },
         {
           "url": "https://eduardobragaam.com.br/projetos/#content",
           "title": "Projetos - Eduardo Braga",
-          "sha256": "b3f3365d498b68190fe80c9e638d21b5fa4e62fc076cc409621a5ead3ccea816",
+          "sha256": "886e1ec2d61d417bfc5bfd5d77a2bb3d5441344813a9ec438dfce3ebe00b120c",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:12+00:00"
+          "collected_at": "2026-12-31T15:12:05+00:00"
         }
       ],
       "statements": [
@@ -336,8 +336,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/projetos/",
           "source_title": "Projetos - Eduardo Braga",
-          "source_sha256": "5ce432017dd402cba44259ad91b4e38cae455c322490c0ecb698ac8407170803",
-          "collected_at": "2026-12-24T14:51:04+00:00"
+          "source_sha256": "8f97b8d529341fcf5355b55808525cb4a212d0a9551db8a8630ce17057d00483",
+          "collected_at": "2026-12-31T15:11:58+00:00"
         },
         {
           "text": "Para ele, a medida enfrenta a evasão escolar. “Isso significa tirar os meninos das ruas, de dizer não às facções criminosas”. E resumiu: “Entre assegurar uma arma ou um diploma na mão de um cidadão brasileiro, eu quero assegurar um diploma e não uma arma”.",
@@ -345,8 +345,8 @@
           "topics": [],
           "source_url": "https://eduardobragaam.com.br/noticia/braga-defende-segunda-pec-de-ajuste-fiscal-e-diz-que-proposta-vai-alem-do-corte-de-gastos/",
           "source_title": "Braga defende segunda PEC de Ajuste Fiscal e diz que proposta vai além do corte de gastos",
-          "source_sha256": "7efcef697c9b492177c10a35b7e255957ff3281aeb03bb367d277baa074b0ab8",
-          "collected_at": "2026-12-24T14:51:07+00:00"
+          "source_sha256": "82e754b7254e353907694e9d7dd83b2e33c1faf64c7d9ab80ec5d6561d94dd09",
+          "collected_at": "2026-12-31T15:12:00+00:00"
         }
       ],
       "status": "proposals-found",
@@ -899,9 +899,9 @@
         {
           "url": "http://wilsonlimaam.com.br/",
           "title": "Wilson Lima",
-          "sha256": "c243d30797bb090fbab9bdb669a850d39dbf0b8ecaf6325f17a91e16ba65d5b7",
+          "sha256": "a05684f90de32f87b887e0674f9a95537a50b470dc41f3f078b68be8ecd5a872",
           "kind": "official-candidate-site",
-          "collected_at": "2026-12-24T14:51:24+00:00"
+          "collected_at": "2026-12-31T15:12:14+00:00"
         }
       ],
       "statements": [],
